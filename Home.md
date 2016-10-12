@@ -3,7 +3,6 @@
 ## Marshmallow
 
 #### docomo LG G2 L-01F (l01f)
-
 |zip|md5sum|
 |:--|:--:|
 |[aicp_l01f_mm-11.0-UNOFFICIAL-20160701.zip](https://mega.nz#!8FlUGDYJ!Gw7zodj4CYnNo6RyDVrkx9rI1xhCmveWhwMFrbNzUMo)|---|
@@ -13,9 +12,9 @@
 |[aicp_l01f_mm-11.0-UNOFFICIAL-20160711.zip](https://mega.nz#!xZd2nQpA!g9dOd185RsCUX3jNReB0v6JeBMKhw8VOCqSaxtzKabA)|---|
 |[nameless-3.0-l01f-20160713.zip](https://mega.nz#!0VlC2JpQ!yhy_ST3-0A6C_GwczbpMnFtSxbmeRzLHNs9GzqHJYUc)|---|
 |[aicp_l01f_mm-11.0-UNOFFICIAL-20160729.zip](https://mega.nz/#!lclWQSAR!RUNsYasyCWnxLwaNCihZKckwyPlnU3rKdv5VOnehxHE)|[md5sum](https://mega.nz/#!xQFxVCZT!uqpvGoS45F561IvyudBnuDSFXbawobMVO8B1axsGO5Q)
+|[aicp_l01f_mm-11.0-UNOFFICIAL-20161009.zip](https://mega.nz/#!ZAkWGTpS!poaG7tt5Q7xVu091SPEsVPqwkT3DZ-1mEfs2rQvqAjE)|[md5sum](https://mega.nz/#!Ac0DlLRR!aVBX3KcdLmrhE8PBBVE-b37vOwhQxVk5eL7vsyC1EOU)|
 
 #### Nexus 5 (hammerhead)
-
 |zip|md5sum|
 |:--|:--:|
 |[nameless-3.0-hammerhead-20160717.zip](https://mega.nz#!ZJEFVIhT!JirEs9yh1UUE-chIAjtqCwQ3H6iWTBiBGSWJwHOpX9k)|[md5sum](https://mega.nz#!JEcAQSwY!TKtuOLieBkbUZCLNo2TZSgJnPS1RTqD_dD-LaSvXEEM)|
@@ -26,6 +25,13 @@
 |:--|:--:|
 |[cm-13.0-20160819-UNOFFICIAL-thor.zip](https://mega.nz/#!AB01EaqL!6bJqQM5yENusJi6bU_VFcRrM2ydKyAognRQMFbsMqyU)|[md5sum](https://mega.nz/#!9BEnkQpa!weYLYGW9GgGHBui8vCLihJ3R--sQZT2hqcccRlHw6UE)|
 |[aicp_thor_mm-11.0-UNOFFICIAL-20160831.zip](https://mega.nz/#!sYNHmQzY!qDum_marPys-f23eIeeZJvZwgfLpTUQBjIbuRuchx1Y)|[md5sum](https://mega.nz/#!UQtRHB7K!PvpOO6ME_PuP0NivI4_RbPU7zxpvNf7dE2dP2FKlJAs)|
+|aicp_thor_mm-11.0-UNOFFICIAL-20161009.zip](https://mega.nz/#!0Y9VEQYI!yej-inz7VvC8wfOMVxklaf5xFVpfhSiWq9_y-egAze4)|
+[md5sum](https://mega.nz/#!dMFlxLoQ!nTS6IYsX-TFzXXAdaca9goGdL142r7BY5vRpNlX7ui0)|
+
+### HTC J Butterfly (b2wlj)
+|zip|md5sum|
+|:--|:--:|
+|[aicp_b2wlj_mm-11.0-UNOFFICIAL-20161010.zip](https://mega.nz/#!IEcEzTqI!ba90DyGx0xCSaSDghGajZdqKZQ2BfaqYq-1cgbYEPc4)|[md5sum](https://mega.nz/#!EB0z3DST!QKpMv-QerI_atDNdAyBqKyHnas_F4qODm2_UM51w_fk)|
 
 ## TWRP
 |Image|Installable Zip|

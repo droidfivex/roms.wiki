@@ -25,8 +25,7 @@
 |:--|:--:|
 |[cm-13.0-20160819-UNOFFICIAL-thor.zip](https://mega.nz/#!AB01EaqL!6bJqQM5yENusJi6bU_VFcRrM2ydKyAognRQMFbsMqyU)|[md5sum](https://mega.nz/#!9BEnkQpa!weYLYGW9GgGHBui8vCLihJ3R--sQZT2hqcccRlHw6UE)|
 |[aicp_thor_mm-11.0-UNOFFICIAL-20160831.zip](https://mega.nz/#!sYNHmQzY!qDum_marPys-f23eIeeZJvZwgfLpTUQBjIbuRuchx1Y)|[md5sum](https://mega.nz/#!UQtRHB7K!PvpOO6ME_PuP0NivI4_RbPU7zxpvNf7dE2dP2FKlJAs)|
-|[aicp_thor_mm-11.0-UNOFFICIAL-20161009.zip](https://mega.nz/#!0Y9VEQYI!yej-inz7VvC8wfOMVxklaf5xFVpfhSiWq9_y-egAze4)|
-[md5sum](https://mega.nz/#!dMFlxLoQ!nTS6IYsX-TFzXXAdaca9goGdL142r7BY5vRpNlX7ui0)|
+|[aicp_thor_mm-11.0-UNOFFICIAL-20161009.zip](https://mega.nz/#!0Y9VEQYI!yej-inz7VvC8wfOMVxklaf5xFVpfhSiWq9_y-egAze4)|[md5sum](https://mega.nz/#!dMFlxLoQ!nTS6IYsX-TFzXXAdaca9goGdL142r7BY5vRpNlX7ui0)|
 
 ### HTC J Butterfly (b2wlj)
 |zip|md5sum|
